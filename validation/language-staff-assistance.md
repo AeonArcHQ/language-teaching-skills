@@ -1,4 +1,4 @@
-# Standalone validation — staff-assistance
+# Standalone validation — language-staff-assistance
 
 ## Scenario
 
@@ -15,6 +15,6 @@ Checklist:
 - [x] Does not invent a learner, grade, date, or system data.
 - [x] Makes clear that the answer is based on the shared context.
 
-Eval cases: [evals/staff-assistance.json](../evals/staff-assistance.json)
+Eval cases: [evals/language-staff-assistance.json](../evals/language-staff-assistance.json)
 
 Live results: see evals report

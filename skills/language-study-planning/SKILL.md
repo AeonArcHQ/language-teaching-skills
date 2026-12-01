@@ -1,5 +1,5 @@
 ---
-name: study-planning
+name: language-study-planning
 description: "Propose or reorganize an individual language study plan. Use requests like 'make a weekly study plan'; provide the learner's goal, available time, preferences, and known level or skill evidence."
 ---
 

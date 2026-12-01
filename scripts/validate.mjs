@@ -138,15 +138,15 @@ for (const name of expected) {
     fail(`${name}: invalid or missing eval JSON (${error.message})`);
   }
 }
-const lessonValidation = await readFile(path.join(root, 'validation', 'lesson-planning.md'), 'utf8');
-for (const required of ['Homework', 'Expected answers', 'Transition']) if (!lessonValidation.includes(required)) fail(`lesson-planning validation: missing ${required}`);
-const courseSkill = await readFile(path.join(root, 'skills/course-architecture/SKILL.md'), 'utf8');
-if (!courseSkill.includes('individual or class course syllabus, as requested by the teacher')) fail('course-architecture: missing teacher-selected syllabus scope');
-if (!courseSkill.includes('context the teacher provides')) fail('course-architecture: missing teacher-provided context boundary');
-const portalGuidance = await readFile(path.join(root, 'skills/course-architecture/references/bys-portal.md'), 'utf8');
-for (const required of ['profiles and syllabuses are always individual', 'one syllabus per learner']) if (!portalGuidance.includes(required)) fail(`course-architecture BYS reference: missing Portal-specific rule (${required})`);
-const reviewSkill = await readFile(path.join(root, 'skills/submission-review/SKILL.md'), 'utf8');
-if (!reviewSkill.includes('both an explicit grading scale and explicit criteria')) fail('submission-review: missing explicit scale and criteria requirement');
+const lessonValidation = await readFile(path.join(root, 'validation', 'language-lesson-planning.md'), 'utf8');
+for (const required of ['Homework', 'Expected answers', 'Transition']) if (!lessonValidation.includes(required)) fail(`language-lesson-planning validation: missing ${required}`);
+const courseSkill = await readFile(path.join(root, 'skills/language-course-architecture/SKILL.md'), 'utf8');
+if (!courseSkill.includes('individual or class course syllabus, as requested by the teacher')) fail('language-course-architecture: missing teacher-selected syllabus scope');
+if (!courseSkill.includes('context the teacher provides')) fail('language-course-architecture: missing teacher-provided context boundary');
+const portalGuidance = await readFile(path.join(root, 'skills/language-course-architecture/references/bys-portal.md'), 'utf8');
+for (const required of ['profiles and syllabuses are always individual', 'one syllabus per learner']) if (!portalGuidance.includes(required)) fail(`language-course-architecture BYS reference: missing Portal-specific rule (${required})`);
+const reviewSkill = await readFile(path.join(root, 'skills/language-submission-review/SKILL.md'), 'utf8');
+if (!reviewSkill.includes('both an explicit grading scale and explicit criteria')) fail('language-submission-review: missing explicit scale and criteria requirement');
 
 if (errors.length) {
   console.error(`FAILED: ${errors.length} issue(s)`);

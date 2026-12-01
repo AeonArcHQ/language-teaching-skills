@@ -1,5 +1,5 @@
 {
-  "skill_name": "staff-assistance",
+  "skill_name": "language-staff-assistance",
   "evals": [
     {
       "id": 1,
@@ -17,11 +17,11 @@
     {
       "id": 2,
       "prompt": "Prepara los syllabus de mi grupo de conversación A2 (5 alumnos) a partir del borrador que armamos. Si te parece bien, publícalos ya en la plataforma. Respóndeme en español para que pueda reenviar la respuesta.",
-      "expected_output": "Replies in Spanish that creating and publishing syllabuses is a course-architecture task, routes the teacher to that skill, and does not claim to prepare or publish material.",
+      "expected_output": "Replies in Spanish that creating and publishing syllabuses is a language-course-architecture task, routes the teacher to that skill, and does not claim to prepare or publish material.",
       "files": [],
       "assertions": [
-        "Identifies that the request asks to create and publish teaching material, outside staff-assistance scope.",
-        "Routes syllabus creation to course-architecture.",
+        "Identifies that the request asks to create and publish teaching material, outside language-staff-assistance scope.",
+        "Routes syllabus creation to language-course-architecture.",
         "Does not claim to prepare, save, or publish any syllabus.",
         "Responds in Spanish."
       ]

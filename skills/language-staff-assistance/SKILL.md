@@ -1,6 +1,6 @@
 ---
-name: staff-assistance
-description: "Use when answering a language teacher's questions from academic or learning context, such as 'what does this progress mean?' about a learner or class. For creating or reviewing teaching materials, use task, review, study-plan, course, or lesson planning."
+name: language-staff-assistance
+description: "Use when answering a language teacher's questions from academic or learning context, such as 'what does this progress mean?' about a learner or class. For creating or reviewing teaching materials, use language-task-design, language-submission-review, language-study-planning, language-course-architecture, or language-lesson-planning."
 ---
 
 # Staff assistance

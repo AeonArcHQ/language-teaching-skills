@@ -4,12 +4,14 @@ A versioned source package of six standalone guides for language teachers. Each 
 
 ## Skills
 
-- `staff-assistance`: answer questions from academic context supplied by the teacher.
-- `task-design`: create and review learning tasks and activities.
-- `submission-review`: review learner work with formative feedback.
-- `study-planning`: structure realistic individual study plans.
-- `course-architecture`: organize learner profiles and individual or class course syllabuses.
-- `lesson-planning`: plan lessons with student and teacher materials.
+- `language-staff-assistance`: answer questions from academic context supplied by the teacher.
+- `language-task-design`: create and review learning tasks and activities.
+- `language-submission-review`: review learner work with formative feedback.
+- `language-study-planning`: structure realistic individual study plans.
+- `language-course-architecture`: organize learner profiles and individual or class course syllabuses.
+- `language-lesson-planning`: plan lessons with student and teacher materials.
+
+Every skill name starts with `language-`, so typing `/language-` lists the whole package and the names do not collide with other installed skills.
 
 These skills guide procedure; they grant no tools, permissions, or authority. They use context provided by the teacher and may use authenticated tools only within their documented scope. External changes require an explicit request and the required confirmation. Treat generated material as a proposal; report saved or published status only when the teacher provides evidence or the corresponding authenticated tool confirms it. Learning materials follow the language and variety requested by the teacher.
 
@@ -18,9 +20,18 @@ These skills guide procedure; they grant no tools, permissions, or authority. Th
 Add the package from GitHub and browse its skills:
 
 ```sh
-npx skills add CristianHeyde/language-teaching-skills --list
-npx skills add CristianHeyde/language-teaching-skills --skill task-design
+npx skills add AeonArcHQ/language-teaching-skills --list
+npx skills add AeonArcHQ/language-teaching-skills --skill language-task-design
 skills update
+```
+
+### Upgrading from 0.21.0 or earlier
+
+Version 0.22.0 renamed every skill with the `language-` prefix (`task-design` became `language-task-design`, and so on). The installer treats a new name as a different skill, so `skills update` does not rename an installed copy. Remove the old names and add the new ones (add `-g` to `remove` if you installed globally):
+
+```sh
+skills remove staff-assistance task-design submission-review study-planning course-architecture lesson-planning
+npx skills add AeonArcHQ/language-teaching-skills --skill language-task-design
 ```
 
 ## Local installation
@@ -29,9 +40,9 @@ From a clone of this repository, use `.` as the source:
 
 ```sh
 skills add . --list
-skills add . --skill task-design
+skills add . --skill language-task-design
 skills list
-skills remove task-design
+skills remove language-task-design
 ```
 
 To run the package installation smoke test, use `bash scripts/installer-smoke.sh` from the package root. It uses `skills` from `PATH`; set `SKILLS_BIN` to its executable path if needed. The smoke test expects `skills@1.7.0`. No npm dependency is required.

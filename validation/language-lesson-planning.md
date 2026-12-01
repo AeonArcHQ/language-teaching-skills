@@ -1,4 +1,4 @@
-# Standalone validation — lesson-planning
+# Standalone validation — language-lesson-planning
 
 ## Scenario
 
@@ -41,6 +41,6 @@ Checklist:
 - [x] Separates student materials from teacher guidance and does not infer attendance or prior completion.
 - [x] Labels the content as a proposal and does not claim it was taught or published.
 
-Eval cases: [evals/lesson-planning.json](../evals/lesson-planning.json)
+Eval cases: [evals/language-lesson-planning.json](../evals/language-lesson-planning.json)
 
 Live results: see evals report
