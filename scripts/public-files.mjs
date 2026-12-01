@@ -1,5 +1,5 @@
-// Single allowlist of package entries published to the public repository.
-// export-public.mjs copies exactly these entries; validate.mjs scans exactly these files.
+// Single allowlist of the package's public entries.
+// validate.mjs scans exactly these files.
 export const publicEntries = [
   'skills',
   'shared',
@@ -10,7 +10,6 @@ export const publicEntries = [
   'scripts/shared-usage.mjs',
   'scripts/public-files.mjs',
   'scripts/installer-smoke.sh',
-  'scripts/export-public.mjs',
   'README.md',
   'CHANGELOG.md',
   'VERSION',
