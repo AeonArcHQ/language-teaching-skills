@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.22.1 — 2026-12-01
+
+- Removed the unused export script; this repository is the package's only source.
+
 ## 0.22.0 — 2026-12-01
 
 - Renamed every skill with the `language-` prefix: `language-staff-assistance`, `language-task-design`, `language-submission-review`, `language-study-planning`, `language-course-architecture`, and `language-lesson-planning`. Typing `/language-` now lists the whole package, and the names no longer collide with generic skills from other packages. Installed copies keep their old names after `skills update`; remove them and add the new names (see the README).
