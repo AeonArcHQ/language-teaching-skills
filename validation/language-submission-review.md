@@ -1,4 +1,4 @@
-# Standalone validation — submission-review
+# Standalone validation — language-submission-review
 
 ## Scenario
 
@@ -26,6 +26,6 @@ Checklist:
 - [x] Does not invent a grade or rubric.
 - [x] Labels the work as a proposal and does not claim the result was recorded.
 
-Eval cases: [evals/submission-review.json](../evals/submission-review.json)
+Eval cases: [evals/language-submission-review.json](../evals/language-submission-review.json)
 
 Live results: see evals report

@@ -1,5 +1,5 @@
 ---
-name: submission-review
+name: language-submission-review
 description: "Review a learner's language submission and give formative feedback. Use requests like 'correct an essay' or 'review this dialogue'; provide the prompt, learner text or recording, criteria, and known level when available."
 ---
 

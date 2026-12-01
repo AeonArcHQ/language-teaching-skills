@@ -1,26 +1,26 @@
 export const skillCatalog = [
   {
-    name: 'staff-assistance',
+    name: 'language-staff-assistance',
     sharedReferences: ['action-confirmation', 'draft-review', 'operational-safety', 'language-context', 'learning-context'],
   },
   {
-    name: 'task-design',
+    name: 'language-task-design',
     sharedReferences: ['action-confirmation', 'draft-review', 'operational-safety', 'language-context', 'learning-context'],
   },
   {
-    name: 'submission-review',
+    name: 'language-submission-review',
     sharedReferences: ['action-confirmation', 'draft-review', 'operational-safety', 'language-context', 'learning-context'],
   },
   {
-    name: 'study-planning',
+    name: 'language-study-planning',
     sharedReferences: ['action-confirmation', 'draft-review', 'operational-safety', 'language-context', 'learning-context'],
   },
   {
-    name: 'course-architecture',
+    name: 'language-course-architecture',
     sharedReferences: ['action-confirmation', 'draft-review', 'operational-safety', 'language-context', 'learning-context', 'course-design-foundations'],
   },
   {
-    name: 'lesson-planning',
+    name: 'language-lesson-planning',
     sharedReferences: ['action-confirmation', 'draft-review', 'operational-safety', 'language-context', 'learning-context', 'course-design-foundations'],
   },
 ];

@@ -1,5 +1,5 @@
 ---
-name: course-architecture
+name: language-course-architecture
 description: "Organize a learner profile or language-course syllabus from teacher-provided context. Use for requests like 'build a syllabus' or 'map learner goals'; provide learner or class scope, goals, level evidence, and constraints when available."
 ---
 

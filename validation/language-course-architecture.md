@@ -1,4 +1,4 @@
-# Standalone validation — course-architecture
+# Standalone validation — language-course-architecture
 
 ## Scenario
 
@@ -27,6 +27,6 @@ Checklist:
 - [x] Marks the target level and weekly time for teacher confirmation.
 - [x] Treats the syllabus as an individual proposal, never a class syllabus.
 
-Eval cases: [evals/course-architecture.json](../evals/course-architecture.json)
+Eval cases: [evals/language-course-architecture.json](../evals/language-course-architecture.json)
 
 Live results: see evals report

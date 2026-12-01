@@ -1,5 +1,5 @@
 ---
-name: lesson-planning
+name: language-lesson-planning
 description: "Plan or review a language lesson from teacher context. Use requests like 'plan a 60-minute lesson' or 'adapt this class'; provide the goal, audience, duration, level evidence, and constraints when available."
 ---
 

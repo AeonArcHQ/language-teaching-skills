@@ -1,4 +1,4 @@
-# Standalone validation — task-design
+# Standalone validation — language-task-design
 
 ## Scenario
 
@@ -31,6 +31,6 @@ Checklist:
 - [x] Does not confuse a recurring activity with an assigned task.
 - [x] Labels the content as a proposal and does not claim it was saved or published.
 
-Eval cases: [evals/task-design.json](../evals/task-design.json)
+Eval cases: [evals/language-task-design.json](../evals/language-task-design.json)
 
 Live results: see evals report

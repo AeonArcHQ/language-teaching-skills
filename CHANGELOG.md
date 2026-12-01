@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.22.0 — 2026-12-01
+
+- Renamed every skill with the `language-` prefix: `language-staff-assistance`, `language-task-design`, `language-submission-review`, `language-study-planning`, `language-course-architecture`, and `language-lesson-planning`. Typing `/language-` now lists the whole package, and the names no longer collide with generic skills from other packages. Installed copies keep their old names after `skills update`; remove them and add the new names (see the README).
+- language-staff-assistance names the exact skills it routes material requests to.
+- The README installs from `AeonArcHQ/language-teaching-skills`, the repository's current home.
+
 ## 0.21.0 — 2026-10-14
 
 - Documented the `reviewDocument` contract in the submission-review and staff-assistance portal references: `revisedText` plus one `rangeComment` per relevant correction, anchored by a literal, unique `anchorText` copied from `revisedText`; `generalFeedback` does not replace range comments.

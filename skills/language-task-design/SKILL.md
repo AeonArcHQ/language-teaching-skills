@@ -1,5 +1,5 @@
 ---
-name: task-design
+name: language-task-design
 description: "Create, review, or adapt a language task or activity. Use requests like 'build a rubric' or 'design a pair activity'; provide the goal, audience, level evidence, format, and constraints when available."
 ---
 

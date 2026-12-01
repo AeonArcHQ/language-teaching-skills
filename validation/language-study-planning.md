@@ -1,4 +1,4 @@
-# Standalone validation — study-planning
+# Standalone validation — language-study-planning
 
 ## Scenario
 
@@ -23,6 +23,6 @@ Checklist:
 - [x] Does not mark activities complete or add unavailable time.
 - [x] Labels the plan as a proposal without claiming it was saved.
 
-Eval cases: [evals/study-planning.json](../evals/study-planning.json)
+Eval cases: [evals/language-study-planning.json](../evals/language-study-planning.json)
 
 Live results: see evals report
